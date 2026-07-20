@@ -1,5 +1,12 @@
-node_modules
-# Keep environment variables out of version control
+# Dependencies
+node_modules/
+
+# Environment variables
 .env
 
+# Prisma generated client (only if you're using a custom output directory)
 /generated/prisma
+
+# SQLite databases
+*.db
+*.sqlite
