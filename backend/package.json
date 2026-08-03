@@ -14,16 +14,18 @@
     "prisma:studio": "prisma studio"
   },
   "dependencies": {
-    "@prisma/client": "^7.8.0",
+    "@prisma/client": "^6.19.3",
     "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.7",
-    "cors": "^2.8.5",
+    "cors": "^2.8.6",
+    "csrf": "^3.1.0",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "express-rate-limit": "^8.6.0",
     "express-session": "^1.19.0",
     "helmet": "^8.3.0",
     "morgan": "^1.10.1",
+    "uuid": "^14.0.1",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -35,11 +37,18 @@
     "@types/morgan": "^1.9.10",
     "@types/node": "^26.1.1",
     "@types/supertest": "^7.2.1",
+    "@types/uuid": "^10.0.0",
     "nodemon": "^3.1.14",
-    "prisma": "^7.8.0",
+    "prisma": "^6.19.3",
     "supertest": "^7.2.2",
     "tsx": "^4.23.1",
     "typescript": "^5.9.2",
     "vitest": "^4.1.10"
+  },
+  "allowScripts": {
+    "@prisma/engines@7.8.0": true,
+    "bcrypt@6.0.0": true,
+    "esbuild@0.28.1": true,
+    "prisma@7.8.0": true
   }
 }
